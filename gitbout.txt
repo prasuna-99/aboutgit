@@ -86,3 +86,6 @@ delets the branch
 
 -git remote add origin https://github.com/username/about-git.git
 Connect to GitHub
+
+
+check checck 
