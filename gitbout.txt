@@ -1,0 +1,88 @@
+git => version control service provider
+git =>central online server 
+basically cloud backup for code 
+make collaboration and remote access possible 
+and stored code can be pulled back up local 
+
+##core  structure 
+- local => own computer 
+- remote => cloud (oush or uploading  the code )
+
+#stage ( save the change )
+changes are ready and readyto move to the next step 
+
+#local repository 
+stage file are send to the repository a temporary sapce where the files are sit between working directory and repositiory 
+
+#commit 
+comment of project histroy 
+
+#repository
+the version of files are store with their complete change history 
+
+** Install the git **
+
+the check if the git is available basically
+-git --version 
+
+-ls -Force 
+helps to see the hidden files created by  the git itself
+
+-git clone (link)
+clone the files from the repository to the local storage 
+
+-git status 
+git detects the changes 
+
+-git add <filename>
+add the files for tracking 
+
+-git rm --cached filename
+untrack a file or folder 
+
+-git commit -m "lorem"
+
+branch
+a separate line of development used to work on feature without directly changing the main branch 
+
+HEAD 
+a pointer that points to current branch 
+
+Git bash 
+treminal for running the git in window 
+
+-git show <commit-id>
+display details about a commit or object 
+
+-git branch <branchname>
+create a branch
+
+-git switch -c <branchname>
+switches to branch
+
+-git branch -d <branchname>
+delets the branch 
+
+** TO MERGE THE BRANCH  **
+First switch to targeted branch 
+then:
+
+-git merge <branchname>
+
+merge conflict 
+when the two branch have modified same part 
+
+to resolve the conflict 
+        *maunally fixing by checking the versions 
+
+//
+-git fetch origin
+s downloads information about remote branches without merging anything into your current branch.
+
+-git branch -avv
+
+-git branch -d <branchname>
+delets the branch
+
+-git remote add origin https://github.com/username/about-git.git
+Connect to GitHub
