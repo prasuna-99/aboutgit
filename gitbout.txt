@@ -80,6 +80,7 @@ to resolve the conflict
 s downloads information about remote branches without merging anything into your current branch.
 
 -git branch -avv
+This will show us your local and GitHub branches.
 
 -git branch -d <branchname>
 delets the branch
@@ -90,4 +91,7 @@ Connect to GitHub
 -git remote set-url origin (link )
 to connect to exiting repos 
 
-check checck 
+when the git command push the folder and github show the compare and pull request 
+
+-git merge origin/main --allow-unrelated-histories
+your local project and the README created on GitHub started as separate Git histories.
