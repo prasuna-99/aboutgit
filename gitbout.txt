@@ -96,3 +96,13 @@ when the git command push the folder and github show the compare and pull reques
 -git merge origin/main --allow-unrelated-histories
 your local project and the README created on GitHub started as separate Git histories.
 This tells Git to combine two histories that don't share a common starting commit.
+
+
+in case your local Git repository and the GitHub repository have different commit histories.
+-git fetch origin 
+-git branch -r
+-git pull origin main --allow -unrelated-histories 
+-git status 
+-git add .
+-git commit -m
+-git push -u origin main 
